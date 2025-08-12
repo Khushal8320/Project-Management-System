@@ -1,0 +1,26 @@
+Hardware Requirements:
+  Ram: 4GB+
+  Processor: i3+
+  Storage: 100GB
+  
+Software Requirements:
+  For Coding: Any Code Editor Which is Support Ruby on Rails
+  Os: Any Os (Preffered: Linux or Mac)
+  Front-end: HTML, CSS, React
+  Back-end: Ruby on Rails
+  Database: Postgresql
+  
+Features:
+  Sign In: If sign up was done already then do sign in for further use of website
+  Admin's Feature: Manage all Roles
+  Manager's Feature: Add Project, Assign Task To Employee, Track Progress of Project, Add and Remove Employee from Projects
+  Employee's Feature: Give Follow up of Daily Task to Manager, Issu Raise in Project
+  
+  Project Status: Due Date, Start Date, Runnig, Delay, Completed
+  
+  Time-Tracking Feature for Employee
+  
+  
+  
+  
+  
